@@ -2,16 +2,11 @@
   <img src="banner.png" width="100%" alt="Developer banner">
 </div>
 
-<h1 align="center">Hi 👋, I'm Kevin Harrison P</h1>
+<h1 align="center">👋 Hi, I'm Sunil Mukesh P</h1>
 
 <h3 align="center">
-Web & App Developer | UI & UX Developer | CSE Student | Co-Founder @ CredAura Technologies
+Mechanical Engineering Student | Scripts Developer | Lua & FiveM Developer | Robotics & Automation Enthusiast
 </h3>
-
----
-# 👋 Hi, I'm Sunil Mukesh P
-
-### Mechanical Engineering Student | Scripts Developer | Lua & FiveM Developer | Robotics & Automation Enthusiast
 
 ---
 
